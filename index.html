@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" id="theme-css">
+    <title>Modo Escuro e Claro</title>
+    <script src="java.js" defer></script>
+</head>
+
+<body>
+    <div id="pagina-inicial">
+        <div id="barra-menu">
+            <div id="titulo-menu">MENU</div>
+            <ul id="lista-menu">
+                <li id="botao-inicio">Início</li>
+                <li id="botao-sobre">Sobre</li>
+                <li id="botao-habilidades">Habilidades</li>
+                <li id="botao-projetos">Projetos</li>
+                <li id="botao-contato">Contato</li>
+                <li>
+                    <div id="botao-modo" onclick="claro()">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                            viewBox="0 -960 960 960" width="24px" fill="#000000">
+                            <path
+                                d="M484-80q-84 0-157.5-32t-128-86.5Q144-253 112-326.5T80-484q0-146 93-257.5T410-880q-18 99 11 193.5T521-521q71 71 165.5 100T880-410q-26 144-138 237T484-80Zm0-80q88 0 163-44t118-121q-86-8-163-43.5T464-465q-61-61-97-138t-43-163q-77 43-120.5 118.5T160-484q0 135 94.5 229.5T484-160Z" />
+                        </svg>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div id="container">
+           
+            <div class="bloco-modal"><button id="abrirModal0">Abrir formulário</button>
+                <div id="janelaModal0" class="janela-modal">
+                    <div class="conteudo-modal">
+                        <span class="fechar-modal">&times;</span>
+                        <div class="formulario-contato">
+                            <div class="titulo-formulario">FORMULÁRIO</div>
+                            <div class="campo-nome">
+                                <input type="text" placeholder="Nome">
+                            </div>
+                            <div class="campo-endereco">
+                                <input type="text" placeholder="Endereço">
+                            </div>
+                            <div class="campo-telefone">
+                                <input type="text" placeholder="Telefone" id="txb-tel0" oninput="mascara_tel()" maxlength="14">
+                            </div>
+                            <div class="campo-cpf">
+                                <input type="text" placeholder="CPF" id="txb-cpf0" oninput="mascara_cpf()" maxlength="14">
+                            </div>
+                            <div class="campo-idade">
+                                <input type="text" placeholder="Idade">
+                            </div>
+                            <div class="campo-rg">
+                                <input type="text" placeholder="RG" id="txb-rg0" oninput="mascara_rg()" maxlength="12">
+                            </div>
+                            <div class="campo-botao">
+                                <input type="submit" value="Enviar">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="bloco-modal"><button id="abrirModal1">Abrir formulário</button>
+                <div id="janelaModal1" class="janela-modal">
+                    <div class="conteudo-modal">
+                        <span class="fechar-modal">&times;</span>
+                        <div class="formulario-contato">
+                            <div class="titulo-formulario">FORMULÁRIO</div>
+                            <div class="campo-nome">
+                                <input type="text" placeholder="Nome">
+                            </div>
+                            <div class="campo-endereco">
+                                <input type="text" placeholder="Endereço">
+                            </div>
+                            <div class="campo-telefone">
+                                <input type="text" placeholder="Telefone" id="txb-tel1" oninput="mascara_tel()" maxlength="14">
+                            </div>
+                            <div class="campo-cpf">
+                                <input type="text" placeholder="CPF" id="txb-cpf1" oninput="mascara_cpf()" maxlength="14">
+                            </div>
+                            <div class="campo-idade">
+                                <input type="text" placeholder="Idade">
+                            </div>
+                            <div class="campo-rg">
+                                <input type="text" placeholder="RG" id="txb-rg1" oninput="mascara_rg()" maxlength="12">
+                            </div>
+                            <div class="campo-botao">
+                                <input type="submit" value="Enviar">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bloco-modal"><button id="abrirModal2">Abrir formulário</button>
+                <div id="janelaModal2" class="janela-modal">
+                    <div class="conteudo-modal">
+                        <span class="fechar-modal">&times;</span>
+                        <div class="formulario-contato">
+                            <div class="titulo-formulario">FORMULÁRIO</div>
+                            <div class="campo-nome">
+                                <input type="text" placeholder="Nome">
+                            </div>
+                            <div class="campo-endereco">
+                                <input type="text" placeholder="Endereço">
+                            </div>
+                            <div class="campo-telefone">
+                                <input type="text" placeholder="Telefone" id="txb-tel2" oninput="mascara_tel()" maxlength="14">
+                            </div>
+                            <div class="campo-cpf">
+                                <input type="text" placeholder="CPF" id="txb-cpf2" oninput="mascara_cpf()" maxlength="14">
+                            </div>
+                            <div class="campo-idade">
+                                <input type="text" placeholder="Idade">
+                            </div>
+                            <div class="campo-rg">
+                                <input type="text" placeholder="RG" id="txb-rg2" oninput="mascara_rg()" maxlength="12">
+                            </div>
+                            <div class="campo-botao">
+                                <input type="submit" value="Enviar">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bloco-modal"><button id="abrirModal3">Abrir formulário</button>
+                <div id="janelaModal3" class="janela-modal">
+                    <div class="conteudo-modal">
+                        <span class="fechar-modal">&times;</span>
+                        <div class="formulario-contato">
+                            <div class="titulo-formulario">FORMULÁRIO</div>
+                            <div class="campo-nome">
+                                <input type="text" placeholder="Nome">
+                            </div>
+                            <div class="campo-endereco">
+                                <input type="text" placeholder="Endereço">
+                            </div>
+                            <div class="campo-telefone">
+                                <input type="text" placeholder="Telefone" id="txb-tel3" oninput="mascara_tel()" maxlength="14">
+                            </div>
+                            <div class="campo-cpf">
+                                <input type="text" placeholder="CPF" id="txb-cpf3" oninput="mascara_cpf()" maxlength="14">
+                            </div>
+                            <div class="campo-idade">
+                                <input type="text" placeholder="Idade">
+                            </div>
+                            <div class="campo-rg">
+                                <input type="text" placeholder="RG" id="txb-rg3" oninput="mascara_rg()" maxlength="12">
+                            </div>
+                            <div class="campo-botao">
+                                <input type="submit" value="Enviar">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="rodape-pagina">
+            <ul id="lista-rodape">
+                <li class="item-rodape"></li>
+                <li class="item-rodape"></li>
+                <li class="item-rodape"></li>
+                <li class="item-rodape"></li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
